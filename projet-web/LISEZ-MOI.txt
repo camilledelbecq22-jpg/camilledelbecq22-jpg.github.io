@@ -1,0 +1,5 @@
+Mets ici TOUS les fichiers de ton site Michael Jackson :
+style.css, presentation.pdf, thriller.mp4, affiche.jpg, photo1.jpg, photo2.jpg, photo3.jpg,
+album1.html a album4.html, album1_mini.png a album4_mini.png, insta.png, facebook.png
+(le fichier index.html est deja la). Ensuite le bouton "Voir le site" du portfolio fonctionnera.
+Conseil : si thriller.mp4 est tres lourd (plus de 100 Mo), garde plutot le lien YouTube.

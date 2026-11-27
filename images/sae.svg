@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d24d78"/><stop offset="1" stop-color="#431327"/></linearGradient></defs>
+<rect width="640" height="400" fill="url(#g)"/>
+<circle cx="250" cy="165" r="38" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="390" cy="165" r="38" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="320" cy="235" r="38" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M285 170h70M265 200l35 -5M375 200l-35 -5" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="372" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" letter-spacing="4" fill="#fff" fill-opacity=".75">CAPTURE D’ÉCRAN À INSÉRER</text>
+</svg>
